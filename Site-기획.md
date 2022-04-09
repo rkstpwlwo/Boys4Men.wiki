@@ -12,6 +12,8 @@
 
 
 ## DB schema
+![DB_Diagram_white](https://user-images.githubusercontent.com/78368140/162559430-87edb73e-8a4f-4869-ae79-6ce081dcb84b.png)
+
 ## Wireframe
 ## UI Design
 ## API Document
