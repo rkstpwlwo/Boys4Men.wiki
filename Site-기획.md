@@ -11,7 +11,7 @@
   >* 회원 탈퇴 기능
 
 
-## DB schema
+## DB schema (다이어그램)
 <img width="605" alt="DB 스키마_diagram_white" src="https://user-images.githubusercontent.com/78368140/162559645-b92c4167-0d6c-4762-9aef-a5ee89ea2e1e.png">
 
 
