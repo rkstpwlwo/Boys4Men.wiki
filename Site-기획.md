@@ -10,8 +10,10 @@
 >* 마이페이지를 통한 회원 정보 조회, 수정, 비밀번호 변경 기능
 >* 회원 탈퇴 기능
 
+
 ## DB schema
 <img width="605" alt="DB 스키마_diagram_white" src="https://user-images.githubusercontent.com/78368140/162559645-b92c4167-0d6c-4762-9aef-a5ee89ea2e1e.png">
+
 
 ## Wireframe
 <img width="857" alt="1" src="https://user-images.githubusercontent.com/78368140/162560107-d7d79cf9-94f2-487a-b021-1c8bc4031df5.png">
@@ -23,6 +25,7 @@
 <img width="856" alt="8" src="https://user-images.githubusercontent.com/78368140/162560178-33ec8cdd-1e87-4f0c-aee8-dced78f98d69.png">
 <img width="856" alt="9" src="https://user-images.githubusercontent.com/78368140/162560185-dbd12ec6-75fc-41b8-9292-dc0b26a8a7d7.png">
 
+
 ## API Document
 * 프로젝트 요구사항
 * Bare minimum requirements
@@ -32,6 +35,7 @@
 >* genre : 전체 장르 리스트, mbti 유형별 추천 장르
 * Advanced
 추천 음악관련 공연 정보 및 공연장 위치 안내지도 구현 예정
+
 
 ## Flow Chart
 <img width="1042" alt="스크린샷 2022-04-09 오후 3 47 10" src="https://user-images.githubusercontent.com/78368140/162560340-2960d439-4255-4d05-99b2-ba2a454329d9.png">
