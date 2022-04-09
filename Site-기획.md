@@ -32,3 +32,21 @@
 <img width="856" alt="9" src="https://user-images.githubusercontent.com/78368140/162562317-4ef51630-2fb1-44d3-915f-2b7c60a34177.png">
 <img width="856" alt="10" src="https://user-images.githubusercontent.com/78368140/162562320-d6ed64ac-afd9-461c-8545-e589c104abb0.png">
 
+<br />
+
+## API Document
+
+* 프로젝트 요구사항
+* Bare minimum requirements
+ >* user : 회원가입, 로그인, 로그아웃, 회원정보 조회 및 수정, 탈퇴
+ >* post : 게시판 조회(전체, 특정 게시물) 및 등록, 수정, 삭제
+ >* comment : 댓글 조회 및 등록
+ >* genre : 전체 장르 리스트, mbti 유형별 추천 장르
+* Advanced
+ >* 추천 음악관련 공연 정보 및 공연장 위치 안내지도 구현 예정
+
+<br />
+
+## Flow Chart
+<img width="1042" alt="스크린샷 2022-04-09 오후 3 47 10" src="https://user-images.githubusercontent.com/78368140/162562419-345d8b08-7d39-4072-80d3-770026176b61.png">
+
