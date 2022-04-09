@@ -33,5 +33,6 @@
 * Advanced
 추천 음악관련 공연 정보 및 공연장 위치 안내지도 구현 예정
 
-
 ## Flow Chart
+<img width="1042" alt="스크린샷 2022-04-09 오후 3 47 10" src="https://user-images.githubusercontent.com/78368140/162560340-2960d439-4255-4d05-99b2-ba2a454329d9.png">
+
