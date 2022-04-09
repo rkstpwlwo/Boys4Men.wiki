@@ -12,7 +12,8 @@
 
 
 ## DB schema
-![DB_Diagram_white](https://user-images.githubusercontent.com/78368140/162559430-87edb73e-8a4f-4869-ae79-6ce081dcb84b.png)
+<img width="605" alt="DB 스키마_diagram_white" src="https://user-images.githubusercontent.com/78368140/162559645-b92c4167-0d6c-4762-9aef-a5ee89ea2e1e.png">
+
 
 ## Wireframe
 ## UI Design
